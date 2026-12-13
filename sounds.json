@@ -1,0 +1,187 @@
+{
+ "sounds": [
+  {
+   "id": "nur_jarih_tam",
+   "kind": "ezan",
+   "title": {
+    "tr": "Sade ezan",
+    "en": "Plain adhan"
+   },
+   "hint": {
+    "tr": "Tam, sade okuyuş · 26 sn",
+    "en": "Full, recited plainly · 26 s"
+   },
+   "android": {
+    "file": "nur_jarih_tam.ogg",
+    "sha256": "aa57869d12ca012260339a1b21ad80521763f0fc33da2fdb247bbd9de8b88c42"
+   },
+   "credit": "Jarih (Wikimedia Commons, Adhan wiki.oga), CC BY-SA 3.0",
+   "ios": {
+    "file": "nur_jarih_tam.wav",
+    "sha256": "101cce94351f87db1bd894ae77d0f0e1334b7dc1aff9f0f7afccf46168b4cf1d"
+   }
+  },
+  {
+   "id": "nur_b9_kisa",
+   "kind": "ezan",
+   "title": {
+    "tr": "Cami ezanı · kısa",
+    "en": "Mosque · short"
+   },
+   "hint": {
+    "tr": "Açılış · 12 sn",
+    "en": "The opening · 12 s"
+   },
+   "android": {
+    "file": "nur_b9_kisa.ogg",
+    "sha256": "3befba7129c6d338162d7239596510e995b05f8735f3d902449fcf94a31220c7"
+   },
+   "credit": "B9 (Wikimedia Commons, Oración Al-Azzan.ogg), public domain",
+   "ios": {
+    "file": "nur_b9_kisa.wav",
+    "sha256": "73f014d0ed28b1fc457ee416346d8f4d4d279db74264e22e04e0b107a16fa3a0"
+   }
+  },
+  {
+   "id": "nur_b9_orta",
+   "kind": "ezan",
+   "title": {
+    "tr": "Cami ezanı · uzun",
+    "en": "Mosque · longer"
+   },
+   "hint": {
+    "tr": "Ezanın ilk bölümü · 29 sn",
+    "en": "The first part · 29 s"
+   },
+   "android": {
+    "file": "nur_b9_orta.ogg",
+    "sha256": "8cd2ccc46f4bbb8cb11d085b3f1ffc616969eb15cb9411bc87a30838a6488a6e"
+   },
+   "credit": "B9 (Wikimedia Commons, Oración Al-Azzan.ogg), public domain",
+   "ios": {
+    "file": "nur_b9_orta.wav",
+    "sha256": "fcdbb9b685cbdd1aea565b4277432f87c3762614a3acd192727802ac888e0c6e"
+   }
+  },
+  {
+   "id": "nur_saba",
+   "kind": "tone",
+   "title": {
+    "tr": "Saba",
+    "en": "Saba"
+   },
+   "hint": {
+    "tr": "Sabah makamında ney · 8 sn",
+    "en": "A ney in the dawn maqam · 8 s"
+   },
+   "android": {
+    "file": "nur_saba.ogg",
+    "sha256": "1b061c1c59e4351fcaa04c6b261fb8d0b4580109f24e814e35aa9a8c73026e71"
+   },
+   "ios": {
+    "file": "nur_saba.wav",
+    "sha256": "1fdb37aefc9cb0777fc7bab96981a5d0c400f8007a2558e2436e880b12baa558"
+   }
+  },
+  {
+   "id": "nur_gulsen",
+   "kind": "tone",
+   "title": {
+    "tr": "Gülşen",
+    "en": "Garden"
+   },
+   "hint": {
+    "tr": "Rast makamında arp · 7 sn",
+    "en": "Harp in maqam Rast · 7 s"
+   },
+   "android": {
+    "file": "nur_gulsen.ogg",
+    "sha256": "0daaa332a3a055203fbefb2caea174c143196caa314d5fccad02c6ed44d8f17c"
+   },
+   "ios": {
+    "file": "nur_gulsen.wav",
+    "sha256": "f48b2dc856ce693996f0cc49186912d8d8ce638e3fb5bf8bca36ac98c64c303c"
+   }
+  },
+  {
+   "id": "nur_mihrap",
+   "kind": "tone",
+   "title": {
+    "tr": "Mihrap",
+    "en": "Mihrab"
+   },
+   "hint": {
+    "tr": "Ağır yaylılar · 9 sn",
+    "en": "Slow strings · 9 s"
+   },
+   "android": {
+    "file": "nur_mihrap.ogg",
+    "sha256": "9c81bf00cc715a1ea1fd75b79c0b8f3cfcd6baa95ab8b8c5b298ec5d288e8f93"
+   },
+   "ios": {
+    "file": "nur_mihrap.wav",
+    "sha256": "40bbda0037be0a24133632d3c6397ec17e755f48defb488b075beb5291af32b5"
+   }
+  },
+  {
+   "id": "nur_gece",
+   "kind": "tone",
+   "title": {
+    "tr": "Gece",
+    "en": "Night"
+   },
+   "hint": {
+    "tr": "Sakin arp ve yaylılar · 8 sn",
+    "en": "Calm harp and strings · 8 s"
+   },
+   "android": {
+    "file": "nur_gece.ogg",
+    "sha256": "d6ab0bde80149f4478d3c91c4f515a82778210e137e3af4f762cf50ca7e42fa6"
+   },
+   "ios": {
+    "file": "nur_gece.wav",
+    "sha256": "f64303f0a7a7eee952a87f4b709718997297f746e4135c619d3bafb4cd913286"
+   }
+  },
+  {
+   "id": "nur_yildiz",
+   "kind": "tone",
+   "title": {
+    "tr": "Yıldız",
+    "en": "Star"
+   },
+   "hint": {
+    "tr": "Kısa, parlak · 4 sn",
+    "en": "Short and bright · 4 s"
+   },
+   "android": {
+    "file": "nur_yildiz.ogg",
+    "sha256": "ef9632107f66921522cab97397fbbdbe6106126644afb40748ee7f1d133f8177"
+   },
+   "ios": {
+    "file": "nur_yildiz.wav",
+    "sha256": "5db50d228220cffd5b98034b55d0e8a779c5802896d260482dfbb22c93a28e15"
+   }
+  },
+  {
+   "id": "nur_selam",
+   "kind": "tone",
+   "title": {
+    "tr": "Selam",
+    "en": "Greeting"
+   },
+   "hint": {
+    "tr": "Kısa arp · 3 sn",
+    "en": "Short harp · 3 s"
+   },
+   "android": {
+    "file": "nur_selam.ogg",
+    "sha256": "915ac8b686e11cc8ae4cacddf04d2ac46415ed9ee9135ade19b43e3d7e99fd89"
+   },
+   "ios": {
+    "file": "nur_selam.wav",
+    "sha256": "331cf78d9fc322d69ccca537cee92eda11caba40f43e4b76476af7e1459be6ad"
+   }
+  }
+ ]
+}
